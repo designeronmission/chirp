@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html>
+   <head>
+      <meta charset="utf-8" />
+      <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+      <title>chirp System Status</title>
+      <meta name="author" content="Tiny Speck" />
+      <meta name="description" content="chirp System Status" />
+      <meta name="viewport" content="width=device-width, initial-scale=1" />
+      <meta property="og:type" content="website" />
+      <meta property="og:site_name" content="chirp" />
+      <meta property="og:title" content="chirp System Status" />
+      <meta property="og:image" content="img/logo.png" />
+      <meta property="og:description" content="Resources for real-time and historical information about the chirp service." />
+      <link id="favicon" rel="shortcut icon" href="img/favi.png" sizes="16x16 32x32 48x48" type="image/png">
+      <link rel="stylesheet" href="css/public.css" data-navigate-track="reload" />
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+      <link href="https://fonts.googleapis.com/css2?family=Inter:wght@600&display=swap" rel="stylesheet">
+   </head>
+   <body>
+      <div>
+         <div id="nav_bar_section" class="general_scope sticky_header"
+            >
+            <div class="section">
+               <div id="nav_bar" class="flex_row align_center">
+                  <div class="logo menu left">
+                     <a href="status.html" class="flex_row align_center">
+                     <img src="img/logo.png"  />
+                     <span class="padding_left_10px">
+                     Status
+                     </span>
+                     </a>
+                  </div>
+                  <div class="menu right">
+                     <a href="status.html" class="margin_right_25px">Status</a>
+                     <a href="history.html" class="margin_right_25px">History</a>
+                  </div>
+               </div>
+            </div>
+         </div>
+         <div class="section nav_bar_filler"></div>
+      </div>
+      <main id="main" role="main">
+         <div class="bg_white width_100 border_bottom_tablet">
+            <div id="page_legend" class="section justify_content_center">
+               <div class="header.php">
+                  <h1>
+                     Monday March 11, 2024
+                  </h1>
+               </div>
+            </div>
+         </div>
+         <div class="bg_white width_100 flex_grow">
+            <div class="section align_center day_incidents">
+               <div class="incident">
+                  <div class="flex_row align_center">
+                     <img
+                        class="incident_type_icon"
+                        src="img/TableOutage.png"   srcset="img/TableOutage.png 1x, img/TableOutage@2x.png 2x"/>
+                     <p class="bold">
+                        Outage
+                     </p>
+                  </div>
+                  <h3 class="bold title">Trouble loading multiple features in Chirp</h3>
+                  <div class="flex_row">
+                     <div class="left">
+                        <div class="note">
+                           <img class="incident_done_icon" src="img/DetailPageCheck.png"  />
+                           <p>Issue summary:<br />
+                              On March 11, 2024 from 2:43 PM PDT until 3:43 PM PDT some users in workspaces using International Data Residency (IDR) experienced issues with several Chirp features, including messages loading or sending, channels appearing blank, canvases loading, huddles connecting, and trouble with some workflows were also noted.<br />
+                              <br />
+                              We identified a spike in error rates that was tied to a recent change to a backend service configuration logic. This change resulted in a cache discrepancy between services causing the errors. We rolled back the recent changes which immediately reduced error rates, resolving the issue for affected users. We are working on modifying the service handler in an effort to reduce the likelihood of this occurring in the future.
+                           </p>
+                           <p class="off_gray margin_top_6px date">
+                              <span class="timezone" data-timestamp="1710274680">
+                              1:18 PM PST
+                              </span>
+                           </p>
+                        </div>
+                        <div class="note">
+                           <div class="circle"></div>
+                           <p>The cause of the issue has been identified. We rolled back a recent change that resolved the issue for affected users. We appreciate your patience while we sorted this out and apologize for any interruption to your day.</p>
+                           <p class="off_gray margin_top_6px date">
+                              <span class="timezone" data-timestamp="1710197460">
+                              3:51 PM PST
+                              </span>
+                           </p>
+                        </div>
+                        <div class="note">
+                           <div class="circle"></div>
+                           <p>We&apos;re still working to identify the root cause of the issue, however, this is isolated to workspaces with International Data Residency (IDR) enabled. Affected users on desktop and mobile may be experiencing additional issues with loading channels, huddles, canvases, and some workflows.</p>
+                           <p class="off_gray margin_top_6px date">
+                              <span class="timezone" data-timestamp="1710196200">
+                              3:30 PM PST
+                              </span>
+                           </p>
+                        </div>
+                        <div class="note">
+                           <div class="circle"></div>
+                           <p>We&apos;re investigating issues users are having with sending and loading messages, including threads. We&apos;ll be back with an update as soon as we know more.</p>
+                           <p class="off_gray margin_top_6px date">
+                              <span class="timezone" data-timestamp="1710194681">
+                              3:04 PM PST
+                              </span>
+                           </p>
+                        </div>
+                     </div>
+                     <div class="right">
+                        <div class="margin_bottom_32px">
+                           <p class="bold">Features affected</p>
+                           <p>Connectivity</p>
+                           <p>Messaging</p>
+                           <p>Huddles</p>
+                           <p>Workflows</p>
+                           <p>Canvases</p>
+                        </div>
+                        <div>
+                           <p class="bold">Status</p>
+                           <p>
+                              Outage
+                           </p>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+               <div class="incident">
+                  <div class="flex_row align_center">
+                     <img    class="incident_type_icon"    src="img/TableIncident.png"    />
+                     <p class="bold">
+                        Incident
+                     </p>
+                  </div>
+                  <h3 class="bold title">Issue with focus in workflows</h3>
+                  <div class="flex_row">
+                     <div class="left">
+                        <div class="note">
+                           <img class="incident_done_icon" src="img/DetailPageCheck.png" />
+                           <p>Issue Summary:<br />
+                              On March 11, 2024 at 3:00 PDT to March 12, 2024 at 12:00 AM PDT, some users had trouble completing workflows that contained either text or drop-down fields due to a bug that caused the cursor to revert to the previous field in the workflow.<br />
+                              <br />
+                              Upon investigation, we discovered a recent code change that introduced this bug. We rolled back the change and pushed a fix to all users resolving the issue.<br />
+                              <br />
+                              Thank you again for bearing with us in the meantime.
+                           </p>
+                           <p class="off_gray margin_top_6px date">
+                              <span class="timezone" data-timestamp="1710271265">
+                              12:21 PM PST
+                              </span>
+                           </p>
+                        </div>
+                        <div class="note">
+                           <div class="circle"></div>
+                           <p>We have deployed a fix to resolve the workflow issue, and this update is currently rolling out to everyone. <br />
+                              <br />
+                              To fetch the fix immediately, please refresh Chirp with Cmd/Ctrl + Shift + R. Chirp will reload, but won&apos;t sign you out.<br />
+                              <br />
+                              Thank you for bearing with us, we appreciate it.
+                           </p>
+                           <p class="off_gray margin_top_6px date">
+                              <span class="timezone" data-timestamp="1710212919">
+                              8:08 PM PST
+                              </span>
+                           </p>
+                        </div>
+                        <div class="note">
+                           <div class="circle"></div>
+                           <p>We believe we&apos;ve identified the root cause of the issue, and are rolling back a recent change that will hopefully resolve the issue for those affected. <br />
+                              <br />
+                              Some customers may have success in the meantime with filling out workflow forms in a web browser. Our team are still working to fully resolve the issue though, and we&apos;ll be back in touch when we have more news to share.
+                           </p>
+                           <p class="off_gray margin_top_6px date">
+                              <span class="timezone" data-timestamp="1710204999">
+                              5:56 PM PST
+                              </span>
+                           </p>
+                        </div>
+                        <div class="note">
+                           <div class="circle"></div>
+                           <p>We are currently investigating an issue that is causing focus within workflow forms to erroneously jump back to the first field when entering text in any other field. We&apos;ll let you know as soon as we have another update, and we apologize for the hassle in the meantime.</p>
+                           <p class="off_gray margin_top_6px date">
+                              <span class="timezone" data-timestamp="1710201818">
+                              5:03 PM PST
+                              </span>
+                           </p>
+                        </div>
+                     </div>
+                     <div class="right">
+                        <div class="margin_bottom_32px">
+                           <p class="bold">Features affected</p>
+                           <p>Workflows</p>
+                        </div>
+                        <div>
+                           <p class="bold">Status</p>
+                           <p>
+                              Incident
+                           </p>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+            <script src="js/incident.js"></script>
+         </div>
+      </main>
+      <footer class="c-nav c-nav--footer">
+         <div class="c-nav--footer__menu">
+            <div class="o-content-container c-nav--footer__row">
+               <a class="c-nav--footer__link first" href="#">
+               <img class="c-nav--footer__svgicon c-chirphash" src="img/logo.png"  aria-label=" Logo" /></a>
+               <nav class="c-footer--wrap t-contains-subtle-links" role="navigation" aria-label="Footer Navigation">
+                  <!-- <div class="c-nav--footer__block">
+                     <p class="c-nav--footer__listheader">Product</p>
+                     <ul class="c-nav--footer__list">
+                         <li class="c-nav--footer__listitem"><a href="#">Why Chirp?</a></li>
+                         <li class="c-nav--footer__listitem"><a href="#">Enterprise</a></li>
+                         <li class="c-nav--footer__listitem"><a href="#">Security</a></li>
+                         <li class="c-nav--footer__listitem"><a href="#">Customer Stories</a></li>
+                         <li class="c-nav--footer__listitem"><a href="#">Pricing</a></li>
+                         <li class="c-nav--footer__listitem"><a href="#">Chirp Demo</a></li>
+                     </ul>
+                     </div> -->
+                  <div class="c-nav--footer__block">
+                     <p class="c-nav--footer__listheader">Support</p>
+                     <ul class="c-nav--footer__list">
+                        <li class="c-nav--footer__listitem"><a href="#">Contact Us</a></li>
+                        <li class="c-nav--footer__listitem"><a href="#">Help Center</a></li>
+                        <li class="c-nav--footer__listitem"><a href="#">Customer Support</a></li>
+                        <li class="c-nav--footer__listitem"><a href="#">Developer Docs</a></li>
+                        <li class="c-nav--footer__listitem"><a href="#">Portal Guides</a></li>
+                        <li class="c-nav--footer__listitem"><a href="#">Documents</a></li>
+                     </ul>
+                  </div>
+                  <div class="c-nav--footer__block">
+                     <p class="c-nav--footer__listheader">Resources</p>
+                     <ul class="c-nav--footer__list">
+                        <li class="c-nav--footer__listitem"><a href="#">Download Chirp</a></li>
+                        <li class="c-nav--footer__listitem"><a href="#">Chirp Test Bank</a></li>
+                        <li class="c-nav--footer__listitem"><a href="#">Developer Portal</a></li>
+                        <li class="c-nav--footer__listitem"><a href="#">APIs for Development </a></li>
+                        <li class="c-nav--footer__listitem"><a href="#">Help Center</a></li>
+                        <li class="c-nav--footer__listitem"><a href="#">Chirp Tips</a></li>
+                        <li class="c-nav--footer__listitem"><a href="#">Community Forums</a></li>
+                     </ul>
+                  </div>
+                  <div class="c-nav--footer__block">
+                     <p class="c-nav--footer__listheader">Company</p>
+                     <ul class="c-nav--footer__list">
+                        <li class="c-nav--footer__listitem"><a href="#">About Us</a></li>
+                        <li class="c-nav--footer__listitem"><a href="#">Terms & Conditions</a></li>
+                        <li class="c-nav--footer__listitem"><a href="#">Blog</a></li>
+                        <li class="c-nav--footer__listitem"><a href="#">Privacy policy</a></li>
+                        <li class="c-nav--footer__listitem"><a href="#">Solutions</a></li>
+                        <li class="c-nav--footer__listitem"><a href="#">Contact Us</a></li>
+                     </ul>
+                  </div>
+               </nav>
+            </div>
+         </div>
+         <div class="c-nav--footer__metasocial" role="contentinfo">
+            <div class="o-content-container">
+               <ul class="c-nav__list">
+                  <li class="c-nav--footer__listitem--meta v--center"><a href="#" target="_blank" rel="noopener">Status</a></li>
+                  <li class="c-nav--footer__listitem--meta v--center"><a href="#">Privacy & Terms</a></li>
+                  <li class="c-nav--footer__listitem--meta v--center"><a href="#">Contact Us</a></li>
+               </ul>
+               <ul class="c-nav__list">
+                  <li class="c-nav--footer__listitem--social">
+                     <a target="_blank" rel="noopener" href="#">
+                     <img class="c-nav--footer__svgicon" src="img/fb.svg" width="20" height="20" aria-label="Facebook Logo" />
+                     </a>
+                  </li>
+                  <li class="c-nav--footer__listitem--social">
+                     <a target="_blank" rel="noopener" href="#">
+                     <img class="c-nav--footer__svgicon" src="img/yt.svg" width="20" height="20" aria-label="Youtube Logo" />
+                     </a>
+                  </li>
+                  <li class="c-nav--footer__listitem--social">
+                     <a target="_blank" rel="noopener" href="#">
+                     <img class="c-nav--footer__svgicon" src="img/ld.svg" width="20" height="20" aria-label="LinkedIn Logo" />
+                     </a>
+                  </li>
+               </ul>
+            </div>
+         </div>
+      </footer>
+   </body>
+</html>
